@@ -1,4 +1,4 @@
-package org.example.repository;
+package org.example.repository_and_services;
 
 import jakarta.annotation.PostConstruct;
 import lombok.RequiredArgsConstructor;

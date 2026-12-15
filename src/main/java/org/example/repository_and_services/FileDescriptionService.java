@@ -1,8 +1,7 @@
-package org.example;
+package org.example.repository_and_services;
 
 import org.example.entities.FileEntry;
 import org.example.entities.FileEntryWithCleanDescription;
-import org.example.repository.FileEntryRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

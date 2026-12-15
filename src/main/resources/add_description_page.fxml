@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<VBox spacing="10"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.FXControllers.AddDescriptionFXController">
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <TextArea prefHeight="150" promptText="Введите описание файла..." fx:id="descriptionText" />
+    <Button text="Добавить описание" onAction="#click" fx:id="addDescriptionButton"/>
+    <Text fx:id="exceptionText" fill="red"/>
+</VBox>

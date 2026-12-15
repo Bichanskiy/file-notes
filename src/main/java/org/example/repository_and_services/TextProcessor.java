@@ -1,4 +1,4 @@
-package org.example;
+package org.example.repository_and_services;
 
 public class TextProcessor {
     public static String normalizeText(String text) {
